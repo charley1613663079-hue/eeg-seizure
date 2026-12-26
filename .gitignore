@@ -1,0 +1,11 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+.env
+results/features.csv
+results/predictions.csv
+results/signals.png
+.DS_Store
+Thumbs.db
