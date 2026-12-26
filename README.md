@@ -2,7 +2,7 @@
 
 Do spectral power and wavelet energy improve seizure-window F1 beyond six time-domain measures? On the [Kaggle EEG dataset](https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition), adding both feature families increased random forest F1 from 92.57% to 94.51%. All 23 windows from each source recording stay in the same fold.
 
-![Seizure F1 by classifier and feature set](results/comparison.png)
+![Seizure F1 by classifier and feature set](comparison.png)
 
 ## Run from the repository root
 
@@ -38,7 +38,7 @@ A five-fold stratified split of the 500 records uses seed 2026. Each test fold h
 | RF | Time + FFT | 97.64% | 95.03% | 93.09% | 94.05% |
 | RF | All | 97.83% | 95.43% | 93.61% | 94.51% |
 
-![Confusion matrices](results/confusion.png)
+![Confusion matrices](confusion.png)
 
 ## Outputs
 
